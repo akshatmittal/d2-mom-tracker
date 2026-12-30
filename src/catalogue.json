@@ -1,0 +1,2234 @@
+{
+  "items": [
+    {
+      "id": "admirals-cutlass",
+      "name": "Admiral's Cutlass",
+      "description": "Every 10s your next attack deals Strength damage with a huge cleave."
+    },
+    {
+      "id": "aggrons-lucky-tibia",
+      "name": "Aggron's Lucky Tibia",
+      "description": "25% chance to refresh any ability you cast."
+    },
+    {
+      "id": "aiushthas-pendant",
+      "name": "Aiushtha's Pendant",
+      "description": "Killed units have a 25% chance to fight for you for 10s."
+    },
+    {
+      "id": "axe",
+      "name": "Axe",
+      "description": "Every 5 attacks dealt or taken, spin for 50% pure damage."
+    },
+    {
+      "id": "aziyog-scythe",
+      "name": "Aziyog Scythe",
+      "description": "Kills grow your cleave."
+    },
+    {
+      "id": "azwraiths-spear",
+      "name": "Azwraith's Spear",
+      "description": "40% chance on attack to spawn an attacking illusion."
+    },
+    {
+      "id": "ball-of-light",
+      "name": "Ball of Light",
+      "description": "Up to 3 spirits that explode on Captains."
+    },
+    {
+      "id": "bright-feather",
+      "name": "Bright Feather",
+      "description": "Unit-target casts fire a beam that damages enemies and heals allies."
+    },
+    {
+      "id": "calming-mask",
+      "name": "Calming Mask",
+      "description": "Stand still to become a Healing Ward for the team."
+    },
+    {
+      "id": "chaotic-sacrifice",
+      "name": "Chaotic Sacrifice",
+      "description": "Each stage and on deaths, summon a controllable golem."
+    },
+    {
+      "id": "circlet-of-the-omniscience",
+      "name": "Circlet of the Omniscience",
+      "description": "Your healing deals 75% of itself as magic damage around the target."
+    },
+    {
+      "id": "claszureme-cloak",
+      "name": "Claszureme Cloak",
+      "description": "20% chance when hit: 1.5s of invulnerability and 1000 move speed."
+    },
+    {
+      "id": "explosive-boots",
+      "name": "Explosive Boots",
+      "description": "Drop a Proximity Mine every 1000 units you walk."
+    },
+    {
+      "id": "fishing-pole",
+      "name": "Fishing Pole",
+      "description": "Damage block and dispels; Captains drop fish for range and block."
+    },
+    {
+      "id": "flightless-tachi",
+      "name": "Flightless Tachi",
+      "description": "Attacks apply a stacking bleed."
+    },
+    {
+      "id": "frogling-bell",
+      "name": "Frogling Bell",
+      "description": "Casts and buffs summon singing Froglings with team buffs."
+    },
+    {
+      "id": "frostburn-skull",
+      "name": "Frostburn Skull",
+      "description": "Magic and pure damage stack a slowing Frostbite burn."
+    },
+    {
+      "id": "fundamental-threads",
+      "name": "Fundamental Threads",
+      "description": "Tether to an ally to share speed and 40% of your heals."
+    },
+    {
+      "id": "gatling-core",
+      "name": "Gatling Core",
+      "description": "Each attack stacks +20 attack speed until you move."
+    },
+    {
+      "id": "gorgons-gem",
+      "name": "Gorgon's Gem",
+      "description": "Base Strength becomes Intelligence, and mana works as a barrier."
+    },
+    {
+      "id": "grand-magus-staff",
+      "name": "Grand Magus Staff",
+      "description": "Nearby casts stack Curiosity: damage, duration and AoE."
+    },
+    {
+      "id": "gummy-vitamin",
+      "name": "Gummy Vitamin",
+      "description": "Attacks spawn short-lived zombies."
+    },
+    {
+      "id": "jaw-of-the-vile",
+      "name": "Jaw of the Vile",
+      "description": "18% lifesteal, plus permanent max HP from kills."
+    },
+    {
+      "id": "keen-beacon",
+      "name": "Keen Beacon",
+      "description": "Every 3 spells drop 2 missile turrets."
+    },
+    {
+      "id": "kings-pincer",
+      "name": "King's Pincer",
+      "description": "Debuffed enemies explode when they die."
+    },
+    {
+      "id": "lightning-generals-hat",
+      "name": "Lightning General's Hat",
+      "description": "After a cast, your next 3 attacks splash 10% of max mana."
+    },
+    {
+      "id": "loomkeepers-chausses",
+      "name": "Loomkeeper's Chausses",
+      "description": "Neutral key: 4s invisible max-speed dash through enemies."
+    },
+    {
+      "id": "nightsilver-glaive",
+      "name": "Nightsilver Glaive",
+      "description": "Attacks bounce glaives to 3 more enemies."
+    },
+    {
+      "id": "nishai-totem",
+      "name": "Nishai Totem",
+      "description": "Casts stun around you, and spell kills launch enemies."
+    },
+    {
+      "id": "nothl-spear",
+      "name": "Nothl Spear",
+      "description": "No mana: spells cost HP, with Strength regen and burning attacks."
+    },
+    {
+      "id": "old-pebble",
+      "name": "Old Pebble",
+      "description": "Every stage: grow, +1 armor, +20 damage, +4 speed, but -5% attack speed."
+    },
+    {
+      "id": "olympian-gauntlets",
+      "name": "Olympian Gauntlets",
+      "description": "50% chance on attack to fire Arc Lightning."
+    },
+    {
+      "id": "oyo-malt-draught",
+      "name": "Oyo Malt Draught",
+      "description": "+20% status resistance, pulsing speed, and regen when low."
+    },
+    {
+      "id": "paragons-hammer",
+      "name": "Paragon's Hammer",
+      "description": "Bonus pure damage; Zeal lets you attack allies to heal them."
+    },
+    {
+      "id": "phoenix-ash",
+      "name": "Phoenix Ash",
+      "description": "Once per stage, die into a burning sun and revive with full HP and mana."
+    },
+    {
+      "id": "razzils-midas-tonic",
+      "name": "Razzil's Midas Tonic",
+      "description": "Kills drop 2-5 gold."
+    },
+    {
+      "id": "rigwarls-backplate",
+      "name": "Rigwarl's Backplate",
+      "description": "Less damage from the sides and back, plus Quill Sprays."
+    },
+    {
+      "id": "rizzraks-saw",
+      "name": "Rizzrak's Saw",
+      "description": "Casts spin armor-scaling pure blades; getting hit gives armor."
+    },
+    {
+      "id": "rune-cache",
+      "name": "Rune Cache",
+      "description": "A random power rune every stage and every 50s."
+    },
+    {
+      "id": "shadow-priests-chasuble",
+      "name": "Shadow Priest's Chasuble",
+      "description": "Big hits on you or allies trigger a healing Shadow Wave."
+    },
+    {
+      "id": "shodo-tanto",
+      "name": "Shodo Tanto",
+      "description": "Marks the tankiest enemy for crit-and-stun hits."
+    },
+    {
+      "id": "shopkeepers-favor",
+      "name": "Shopkeeper's Favor",
+      "description": "Your first 2 shop rerolls each stage are free."
+    },
+    {
+      "id": "side-gunner",
+      "name": "Side Gunner",
+      "description": "A Side Gunner copies your attack every 1.5s."
+    },
+    {
+      "id": "skeletal-grimoire",
+      "name": "Skeletal Grimoire",
+      "description": "Kills raise skeleton warriors and archers."
+    },
+    {
+      "id": "slom-whistle",
+      "name": "Slom Whistle",
+      "description": "2 Raptors dive-bomb and root nearby enemies every 3s."
+    },
+    {
+      "id": "slyraks-heart",
+      "name": "Slyrak's Heart",
+      "description": "Every 20 kills, turn into a ranged dragon with splash for 15s."
+    },
+    {
+      "id": "snowball-from-cobalt",
+      "name": "Snowball from Cobalt",
+      "description": "Aura weakens nearby enemies; attacks can crit with Walrus Punch."
+    },
+    {
+      "id": "spectral-prowlers",
+      "name": "Spectral Prowlers",
+      "description": "Permanent phase, +20% speed and a damaging trail."
+    },
+    {
+      "id": "staff-of-the-scion",
+      "name": "Staff of the Scion",
+      "description": "Fires an Intelligence-scaling Arcane Bolt every 1.2s."
+    },
+    {
+      "id": "stormcrafters-armor",
+      "name": "Stormcrafter's Armor",
+      "description": "Big hits on you knock enemies back and blast them."
+    },
+    {
+      "id": "strygwyrs-tooth",
+      "name": "Strygwyr's Tooth",
+      "description": "Kills heal 1% HP; your first ability paints a pure-damage Blood Rite."
+    },
+    {
+      "id": "trample-claws",
+      "name": "Trample Claws",
+      "description": "Moving 350 units damages enemies around you."
+    },
+    {
+      "id": "ultimyr-hellchains",
+      "name": "Ultimyr Hellchains",
+      "description": "Debuffed enemies share 15% of the damage you deal."
+    },
+    {
+      "id": "unicycle",
+      "name": "Unicycle",
+      "description": "Neutral key: ride a unicycle that runs over enemies for 200 magic damage."
+    },
+    {
+      "id": "veil-of-avernus",
+      "name": "Veil of Avernus",
+      "description": "20% max HP becomes an exploding barrier, with a strong dispel every 22s."
+    },
+    {
+      "id": "voodoo-staff",
+      "name": "Voodoo Staff",
+      "description": "Casting your ultimate drops a bouncing Death Ward."
+    },
+    {
+      "id": "xins-flame",
+      "name": "Xin's Flame",
+      "description": "Burn aura; ally spells that move you leave dashable Fire Remnants."
+    },
+    {
+      "id": "yurneros-katana",
+      "name": "Yurnero's Katana",
+      "description": "Agility-scaling crits and a Swiftslash every 15s."
+    },
+    {
+      "id": "zarukina-cape",
+      "name": "Zaru'Kina Cape",
+      "description": "Attacks stack speed and evasion; move speed is uncapped."
+    },
+    {
+      "id": "attunement-core",
+      "name": "Attunement Core",
+      "description": "Tempest Double at level 1 (+1 max level), no penalties and 6s longer."
+    },
+    {
+      "id": "blastfire-wraith",
+      "name": "Blastfire Wraith",
+      "description": "Spark Wraith turns passive: every 3rd attack fires one at a nearby enemy."
+    },
+    {
+      "id": "double-bubble",
+      "name": "Double Bubble",
+      "description": "Magnetic Field gets 2 charges that stack, each adding +50 damage and range."
+    },
+    {
+      "id": "flux-capacitor",
+      "name": "Flux Capacitor",
+      "description": "Flux deals double damage around the knockback area, +75 radius."
+    },
+    {
+      "id": "bloody-banner",
+      "name": "Bloody Banner",
+      "description": "Berserker's Call lingers 7s and taunts anyone who walks in; taunted hits count double for Helix."
+    },
+    {
+      "id": "bloody-stew",
+      "name": "Bloody Stew",
+      "description": "Battle Hunger's healing also heals allies within 600 at 50%."
+    },
+    {
+      "id": "executioners-whetstone",
+      "name": "Executioner's Whetstone",
+      "description": "Culling Blade creep kills stack pure damage for the next Blade near a Captain or boss."
+    },
+    {
+      "id": "raging-rotor",
+      "name": "Raging Rotor",
+      "description": "Counter Helix becomes castable; 5 casts in 2s start a 3s flying Helix frenzy."
+    },
+    {
+      "id": "bloated-bilesac",
+      "name": "Bloated Bilesac",
+      "description": "Cosmic Horrors explode on death for their full Impact damage and Madness."
+    },
+    {
+      "id": "curse-whistle",
+      "name": "Curse Whistle",
+      "description": "Shriek of Shuggoth heals allies and gives them 40% lifesteal for 3s."
+    },
+    {
+      "id": "engorgers-orb",
+      "name": "Engorger's Orb",
+      "description": "The Howling Mass at level 1 (+1 level); kills grow its area and extend it."
+    },
+    {
+      "id": "fertile-wraps",
+      "name": "Fertile Wraps",
+      "description": "Enemies dying in Eldritch Grasp have a 65% chance to spawn a Cosmic Horror."
+    },
+    {
+      "id": "arctic-coat",
+      "name": "Arctic Coat",
+      "description": "Freezing Field at level 1 (+1 level), point-targeted and steerable."
+    },
+    {
+      "id": "chilling-cane",
+      "name": "Chilling Cane",
+      "description": "Arcane Aura toggle: spells cost 20% more mana and deal 20% more damage."
+    },
+    {
+      "id": "frosty-locket",
+      "name": "Frosty Locket",
+      "description": "Global Crystal Nova that also shields allies inside it."
+    },
+    {
+      "id": "miniature-igloo",
+      "name": "Miniature Igloo",
+      "description": "Frostbite lasts 1s longer and can heal allies; their attackers get frozen."
+    },
+    {
+      "id": "damathryx-belt",
+      "name": "Damathryx' Belt",
+      "description": "Surge heals 1 HP for every 10 units traveled."
+    },
+    {
+      "id": "ishkafels-kaleidoscope",
+      "name": "Ishkafel's Kaleidoscope",
+      "description": "Ion Shell can be dropped on the ground; all your shells slow by 20%."
+    },
+    {
+      "id": "pocket-mirror",
+      "name": "Pocket Mirror",
+      "description": "Wall of Replica at level 1 (+1 level); every spell spawns an illusion of you."
+    },
+    {
+      "id": "quantum-knuckles",
+      "name": "Quantum Knuckles",
+      "description": "Vacuum grants Intelligence per enemy pulled and makes your attacks cleave."
+    },
+    {
+      "id": "gleaming-hammer",
+      "name": "Gleaming Hammer",
+      "description": "Celestial Hammer stays down for 10s and pulses a mini Solar Guardian."
+    },
+    {
+      "id": "pulsar-explosion",
+      "name": "Pulsar Explosion",
+      "description": "Solar Guardian at level 1 (+1 level); landing fires 8 hammers and maxes Break of Dawn."
+    },
+    {
+      "id": "solar-battery",
+      "name": "Solar Battery",
+      "description": "Luminosity becomes castable: 5s of +100 attack speed and charged hits."
+    },
+    {
+      "id": "sunward-armor",
+      "name": "Sunward Armor",
+      "description": "17% chance to counter attacks or spell damage with a Starbreaker swipe."
+    },
+    {
+      "id": "dezun-charm",
+      "name": "Dezun Charm",
+      "description": "Shadow Wave also gives allies a physical barrier based on Weave stacks."
+    },
+    {
+      "id": "gravediggers-cloak",
+      "name": "Gravedigger's Cloak",
+      "description": "Units under Shallow Grave heal 1% max HP per kill."
+    },
+    {
+      "id": "hexbloom-orchid",
+      "name": "Hexbloom Orchid",
+      "description": "Hits on poisoned enemies can deal +100 damage and spread Poison Touch."
+    },
+    {
+      "id": "nothl-sigil",
+      "name": "Nothl Sigil",
+      "description": "Nothl Projection at level 1 (+1 level); the soul attacks faster and heals your body."
+    },
+    {
+      "id": "aviators-radio",
+      "name": "Aviator's Radio",
+      "description": "Call Down at level 1; Homing Missile hits call in a Call Down strike."
+    },
+    {
+      "id": "napalm-array",
+      "name": "Napalm Array",
+      "description": "Flak Cannon shots leave burning trails behind them."
+    },
+    {
+      "id": "rocket-rig",
+      "name": "Rocket Rig",
+      "description": "Rocket Barrage lasts longer and can be cast on an ally or as an invulnerable turret."
+    },
+    {
+      "id": "wingmans-badge",
+      "name": "Wingman's Badge",
+      "description": "Call Down at level 1 (+1 level); each strike sends 2 Rocket Barrage wingmen."
+    },
+    {
+      "id": "bandits-net",
+      "name": "Bandit's Net",
+      "description": "Bushwhack grows a tree, and every tree you plant becomes an exploding mine."
+    },
+    {
+      "id": "conifer-caltrops",
+      "name": "Conifer Caltrops",
+      "description": "Scurry plants trees as you run, and each one fires an Acorn Shot."
+    },
+    {
+      "id": "seed-repeater",
+      "name": "Seed Repeater",
+      "description": "Attacks have a 24% chance to fire an Acorn Shot."
+    },
+    {
+      "id": "squirrel-scope",
+      "name": "Squirrel Scope",
+      "description": "Sharpshooter at level 1 (+1 level), half mana; Captain kills refresh it and add Spell Amp."
+    },
+    {
+      "id": "buluphonts-aureal-halo",
+      "name": "Buluphont's Aureal Halo",
+      "description": "Deafening Blast hits all around and confuses enemies into attacking each other."
+    },
+    {
+      "id": "gasters-focusing-lens",
+      "name": "Gaster's Focusing Lens",
+      "description": "Alacrity lasts 3s longer and turns attacks into piercing fireballs."
+    },
+    {
+      "id": "sadrons-fourfold-splinter",
+      "name": "Sadron's Fourfold Splinter",
+      "description": "Cold Snap sprays icicles and jumps to a new target when its target dies."
+    },
+    {
+      "id": "sol-apex-mirror",
+      "name": "Sol Apex Mirror",
+      "description": "Sun Strike gets 2 charges and also lands on you, swapping everyone caught."
+    },
+    {
+      "id": "taraks-triune-orb",
+      "name": "Tarak's Triune Orb",
+      "description": "Chaos Meteor drops 2 extra meteors."
+    },
+    {
+      "id": "celestial-saddle",
+      "name": "Celestial Saddle",
+      "description": "Illuminate roots enemies with Solar Bind and speeds up allies."
+    },
+    {
+      "id": "prayer-beads",
+      "name": "Prayer Beads",
+      "description": "Chakra Magic hits 1 extra hero."
+    },
+    {
+      "id": "sanctified-shroud",
+      "name": "Sanctified Shroud",
+      "description": "Blinding Light shields allies for 75% of its damage."
+    },
+    {
+      "id": "wizards-staff",
+      "name": "Wizard's Staff",
+      "description": "Spirit Form at level 1 (+1 level); burns nearby enemies and grows with each spell."
+    },
+    {
+      "id": "adepts-talon",
+      "name": "Adept's Talon",
+      "description": "Shodo Sai parries any damage type; parry-mark hits have 50% lifesteal."
+    },
+    {
+      "id": "kraws-old-faithful",
+      "name": "Kraw's Old Faithful",
+      "description": "Raptor Dance at level 1; Grappling Claw leaves images that strike with Raptor Dance."
+    },
+    {
+      "id": "resonant-uchigatana",
+      "name": "Resonant Uchigatana",
+      "description": "Every Echo Slash strike gets a backward echo."
+    },
+    {
+      "id": "shadowhawks-charm",
+      "name": "Shadowhawk's Charm",
+      "description": "Raven's Veil at level 1 (+1 level), spreads to allies; marks cut your cooldowns."
+    },
+    {
+      "id": "captains-wheel",
+      "name": "Captain's Wheel",
+      "description": "Ghostship at level 1 (+1 level); its crash sets off a 3s Torrent storm."
+    },
+    {
+      "id": "claddish-cutlass",
+      "name": "Claddish Cutlass",
+      "description": "Tidebringer gets 2 charges; every enemy cleaved stacks speed and damage."
+    },
+    {
+      "id": "sea-legs",
+      "name": "Sea Legs",
+      "description": "Under X Marks the Spot, moving spawns Torrents behind you."
+    },
+    {
+      "id": "tiny-boat",
+      "name": "Tiny Boat",
+      "description": "Ghostship at level 1; every Torrent sends a mini Ghostship with a sip of Rum."
+    },
+    {
+      "id": "bottomless-gullet",
+      "name": "Bottomless Gullet",
+      "description": "Catchy Lick kills give permanent Strength and a barrier."
+    },
+    {
+      "id": "frogling-flippers",
+      "name": "Frogling Flippers",
+      "description": "Frogstomp deals 1% more damage per 2 Strength."
+    },
+    {
+      "id": "stomping-metronome",
+      "name": "Stomping Metronome",
+      "description": "Amphibian Rhapsody at level 1 (+1 level); on-beat notes fire mini Frogstomps."
+    },
+    {
+      "id": "swan-song-score",
+      "name": "Swan Song Score",
+      "description": "Enemies dying with Croak of Genius damage left explode for half of it."
+    },
+    {
+      "id": "bronze-legion-emblem",
+      "name": "Bronze Legion Emblem",
+      "description": "A 25% size Overwhelming Odds hits a random nearby enemy every 3s."
+    },
+    {
+      "id": "commanders-warhorn",
+      "name": "Commander's Warhorn",
+      "description": "Gladiators, Unite! at level 1 (+1 level) with 3 invulnerable Stonehall Troopers."
+    },
+    {
+      "id": "pyrebrand",
+      "name": "Pyrebrand",
+      "description": "Press the Attack adds HP regen and burns nearby enemies for that amount."
+    },
+    {
+      "id": "stonehall-gauntlet",
+      "name": "Stonehall Gauntlet",
+      "description": "25% of your attacks proc Moment of Courage; allies get half that chance."
+    },
+    {
+      "id": "brightest-core",
+      "name": "Brightest Core",
+      "description": "Light Strike Array shoots 7 fireballs at nearby enemies."
+    },
+    {
+      "id": "dragon-wings",
+      "name": "Dragon Wings",
+      "description": "Dragon Slave drops Light Strike Arrays along its path and can carry Lina."
+    },
+    {
+      "id": "smoldering-soul",
+      "name": "Smoldering Soul",
+      "description": "Attacks apply Slow Burn that scales with Fiery Soul stacks."
+    },
+    {
+      "id": "splintered-bolt",
+      "name": "Splintered Bolt",
+      "description": "Laguna Blade at level 1 (+1 level), +200 damage and 2 extra bolts."
+    },
+    {
+      "id": "porters-gauntlets",
+      "name": "Porter's Gauntlets",
+      "description": "Dispose grabs everyone around the target and throws them as a group."
+    },
+    {
+      "id": "royal-escort-sash",
+      "name": "Royal Escort Sash",
+      "description": "Bodyguard becomes a 400 radius aura with a shared 175% barrier."
+    },
+    {
+      "id": "springstep-boots",
+      "name": "Springstep Boots",
+      "description": "Unleash at level 1; Rebound landings give a free Fury combo or +3s Unleash."
+    },
+    {
+      "id": "tempest-wraps",
+      "name": "Tempest Wraps",
+      "description": "Unleash at level 1 (+1 level); combos give speed and pulses cut cooldowns."
+    },
+    {
+      "id": "boomstick",
+      "name": "Boomstick",
+      "description": "Spear of Mars explodes at the end for 150% damage and knockback."
+    },
+    {
+      "id": "colosseum",
+      "name": "Colosseum",
+      "description": "Arena of Blood raises a second wall, and the bonuses stack."
+    },
+    {
+      "id": "legion-standard",
+      "name": "Legion Standard",
+      "description": "Bulwark brings 4 invulnerable soldiers that attack in formation."
+    },
+    {
+      "id": "total-rebuke",
+      "name": "Total Rebuke",
+      "description": "Mars blinks to God's Rebuke's target and strikes both front and back."
+    },
+    {
+      "id": "moonlit-fletching",
+      "name": "Moonlit Fletching",
+      "description": "Captain or boss kills with Sacred Arrow add 4% Arrow damage for good."
+    },
+    {
+      "id": "moonstrider-saddle",
+      "name": "Moonstrider Saddle",
+      "description": "Leap makes Mirana immune and shares its bonuses and invisibility on landing."
+    },
+    {
+      "id": "starcallers-sight",
+      "name": "Starcaller's Sight",
+      "description": "Starstorm becomes a channeled meteor rain on a target area."
+    },
+    {
+      "id": "sunburst-quiver",
+      "name": "Sunburst Quiver",
+      "description": "Solar Flare at level 1 (+1 level); gives the team Celestial Quiver damage."
+    },
+    {
+      "id": "deadeye-flintlocks",
+      "name": "Deadeye Flintlocks",
+      "description": "Gunslinger procs fire a half-damage Dead Shot (2s cooldown)."
+    },
+    {
+      "id": "restless-round",
+      "name": "Restless Round",
+      "description": "Dead Shot raises a revenant that circles and hits with The Calling."
+    },
+    {
+      "id": "revenant-charm",
+      "name": "Revenant Charm",
+      "description": "The Calling's revenants hunt enemies instead of forming a ring."
+    },
+    {
+      "id": "veilwalkers-shroud",
+      "name": "Veilwalker's Shroud",
+      "description": "Pierce the Veil at level 1 (+1 level); flying, speed, and kills extend it."
+    },
+    {
+      "id": "false-prophets-manuscripts",
+      "name": "False Prophet's Manuscripts",
+      "description": "False Promise at level 1; saved or revived allies stack speed and damage."
+    },
+    {
+      "id": "fatespinners-threads",
+      "name": "Fatespinner's Threads",
+      "description": "Damage blocked by Fate's Edict is reflected as magic damage in 900 radius."
+    },
+    {
+      "id": "flameweavers-spark",
+      "name": "Flameweaver's Spark",
+      "description": "Every other spell also casts Purifying Flames at 90%."
+    },
+    {
+      "id": "wheel-of-fortune",
+      "name": "Wheel of Fortune",
+      "description": "Fortune's End has a 35% chance to crit for 400%."
+    },
+    {
+      "id": "autocannon",
+      "name": "Autocannon",
+      "description": "Mortimer Kisses at level 1 (+1 level); auto-Scatterblasts while active."
+    },
+    {
+      "id": "dragon-shells",
+      "name": "Dragon Shells",
+      "description": "Mortimer Kisses at level 1; Scatterblast gets 2 charges, knockback and burn."
+    },
+    {
+      "id": "spread-shooter",
+      "name": "Spread Shooter",
+      "description": "Lil' Shredder attacks hit 2 extra enemies."
+    },
+    {
+      "id": "sugarsnaps",
+      "name": "Sugarsnaps",
+      "description": "Firesnap Cookie scales with Strength, heals and speeds up the target."
+    },
+    {
+      "id": "drum-magazine",
+      "name": "Drum Magazine",
+      "description": "Take Aim stacks +50 attack speed with every attack."
+    },
+    {
+      "id": "flak-bombs",
+      "name": "Flak Bombs",
+      "description": "Enemies dying in Shrapnel explode and stun."
+    },
+    {
+      "id": "sawed-off-barrel",
+      "name": "Sawed-off Barrel",
+      "description": "Headshot becomes a cone shotgun blast with guaranteed headshots."
+    },
+    {
+      "id": "training-scope",
+      "name": "Training Scope",
+      "description": "Assassinate at level 1 (+1 level), pierces in a cone; Captain kills stack stats."
+    },
+    {
+      "id": "frenzied-whistle",
+      "name": "Frenzied Whistle",
+      "description": "Charge of Darkness chains to up to 2 more far targets."
+    },
+    {
+      "id": "heavy-dice",
+      "name": "Heavy Dice",
+      "description": "Greater Bash heals you and can chain-bash the same target."
+    },
+    {
+      "id": "imperators-regalia",
+      "name": "Imperator's Regalia",
+      "description": "Bulldoze leaves Spirit Clones that bash enemies who come close."
+    },
+    {
+      "id": "planeshifting-gauntlets",
+      "name": "Planeshifting Gauntlets",
+      "description": "Nether Strike at level 1 (+1 level); 6s ethereal with attack and move speed."
+    },
+    {
+      "id": "bombastic-ordnance",
+      "name": "Bombastic Ordnance",
+      "description": "Proximity Mines at level 1 (+1 level); stepping on your mine launches you."
+    },
+    {
+      "id": "cluster-charge",
+      "name": "Cluster Charge",
+      "description": "Sticky Bombs split into 2 more when they explode."
+    },
+    {
+      "id": "medic-spring",
+      "name": "Medic Spring",
+      "description": "Blast Off! carries allies and heals everyone on landing."
+    },
+    {
+      "id": "spare-coil",
+      "name": "Spare Coil",
+      "description": "Reactive Tazer shocks a bigger area and can be placed as a Tesla Coil."
+    },
+    {
+      "id": "barbed-plate",
+      "name": "Barbed Plate",
+      "description": "Chakram at level 1; Reactive Armor stacks spawn orbiting mini chakrams."
+    },
+    {
+      "id": "lifeline-chain",
+      "name": "Lifeline Chain",
+      "description": "Timber Chain gives a barrier and can target allies."
+    },
+    {
+      "id": "warped-saw",
+      "name": "Warped Saw",
+      "description": "Chakram at level 1 (+1 level); adds a curving second Chakram."
+    },
+    {
+      "id": "whirlwind-rig",
+      "name": "Whirlwind Rig",
+      "description": "Timber Chain triggers Whirling Death when it latches and when you arrive."
+    },
+    {
+      "id": "berserkers-kit",
+      "name": "Berserker's Kit",
+      "description": "Whirling Axes trigger attacks and apply Berserker's Rage effects."
+    },
+    {
+      "id": "hypnotic-salts",
+      "name": "Hypnotic Salts",
+      "description": "Battle Trance at level 1 (+1 level); kills extend it."
+    },
+    {
+      "id": "rage-band",
+      "name": "Rage Band",
+      "description": "Fervor keeps half its stacks; target deaths fire a ranged attack per stack."
+    },
+    {
+      "id": "trick-hatchets",
+      "name": "Trick Hatchets",
+      "description": "Switching forms throws free Whirling Axes."
+    },
+    {
+      "id": "bear-scouts-sash",
+      "name": "Bear Scout's Sash",
+      "description": "Fury Swipes becomes castable and summons 3 bear cubs."
+    },
+    {
+      "id": "dirty-claws",
+      "name": "Dirty Claws",
+      "description": "Earthshock adds 2 Fury Swipes stacks, deals bonus magic damage and lifesteals."
+    },
+    {
+      "id": "rampage-paws",
+      "name": "Rampage Paws",
+      "description": "Enrage at level 1 (+1 level); Enrage spams free Earthshocks."
+    },
+    {
+      "id": "sharp-shredders",
+      "name": "Sharp Shredders",
+      "description": "Overpower kills refresh it and add an extra attack."
+    },
+    {
+      "id": "miasma-fang",
+      "name": "Miasma Fang",
+      "description": "Enemies dying in Venomous Gale release a Poison Nova ring."
+    },
+    {
+      "id": "nesting-urn",
+      "name": "Nesting Urn",
+      "description": "A new Plague Ward absorbs nearby wards into one big ward."
+    },
+    {
+      "id": "serpent-locket",
+      "name": "Serpent Locket",
+      "description": "Allies under Snakekiss burst Poison Sting damage and get a dispel."
+    },
+    {
+      "id": "spiteblood-gland",
+      "name": "Spiteblood Gland",
+      "description": "Noxious Plague at level 1 (+1 level); big hits on you spread it to the attacker."
+    },
+    {
+      "id": "aether-echoes",
+      "name": "Aether Echoes",
+      "description": "Astral Step at level 1; every teleport leaves a pair of Aether Remnants."
+    },
+    {
+      "id": "dimensional-blade",
+      "name": "Dimensional Blade",
+      "description": "Astral Step at level 1 (+1 level); your next 3 attacks cleave 700 ahead."
+    },
+    {
+      "id": "reverberating-gloves",
+      "name": "Reverberating Gloves",
+      "description": "Resonant Pulse's barrier gives attack speed."
+    },
+    {
+      "id": "rift-aid-kit",
+      "name": "Rift Aid Kit",
+      "description": "Dissimilate carries allies, opens portals to them and heals on exit."
+    },
+    {
+      "id": "behemoths-sinew",
+      "name": "Behemoth's Sinew",
+      "description": "Powershot gains +8 damage for every elite, Captain or boss it helps kill."
+    },
+    {
+      "id": "bladed-fletchettes",
+      "name": "Bladed Fletchettes",
+      "description": "Windrun becomes a global team aura, and evaded attacks fire arrows back."
+    },
+    {
+      "id": "scattering-prism",
+      "name": "Scattering Prism",
+      "description": "Focus Fire can be self-cast as a Whirlwind of random shots."
+    },
+    {
+      "id": "sunbreeze-twine",
+      "name": "Sunbreeze Twine",
+      "description": "Shackleshot gives +20% damage amp for every target it hits."
+    }
+  ],
+  "heroes": [
+    {
+      "name": "Arc Warden",
+      "exclusive": [
+        "attunement-core",
+        "blastfire-wraith",
+        "double-bubble",
+        "flux-capacitor"
+      ],
+      "main": [
+        "ball-of-light",
+        "flightless-tachi",
+        "frostburn-skull",
+        "gatling-core",
+        "keen-beacon",
+        "kings-pincer",
+        "lightning-generals-hat",
+        "old-pebble",
+        "shodo-tanto",
+        "side-gunner",
+        "slyraks-heart",
+        "ultimyr-hellchains"
+      ],
+      "flex": [
+        "chaotic-sacrifice",
+        "claszureme-cloak",
+        "explosive-boots",
+        "frogling-bell",
+        "fundamental-threads",
+        "gummy-vitamin",
+        "nightsilver-glaive",
+        "razzils-midas-tonic",
+        "shopkeepers-favor",
+        "snowball-from-cobalt",
+        "spectral-prowlers",
+        "staff-of-the-scion",
+        "strygwyrs-tooth",
+        "veil-of-avernus",
+        "voodoo-staff",
+        "zarukina-cape"
+      ]
+    },
+    {
+      "name": "Axe",
+      "exclusive": [
+        "bloody-banner",
+        "bloody-stew",
+        "executioners-whetstone",
+        "raging-rotor"
+      ],
+      "main": [
+        "aziyog-scythe",
+        "calming-mask",
+        "fishing-pole",
+        "fundamental-threads",
+        "nothl-spear",
+        "old-pebble",
+        "oyo-malt-draught",
+        "rigwarls-backplate",
+        "shadow-priests-chasuble",
+        "slom-whistle",
+        "trample-claws",
+        "veil-of-avernus"
+      ],
+      "flex": [
+        "admirals-cutlass",
+        "aggrons-lucky-tibia",
+        "azwraiths-spear",
+        "ball-of-light",
+        "circlet-of-the-omniscience",
+        "explosive-boots",
+        "frogling-bell",
+        "gummy-vitamin",
+        "jaw-of-the-vile",
+        "keen-beacon",
+        "kings-pincer",
+        "nishai-totem",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "rizzraks-saw",
+        "shopkeepers-favor",
+        "staff-of-the-scion",
+        "strygwyrs-tooth",
+        "unicycle"
+      ]
+    },
+    {
+      "name": "Bex & Bogg",
+      "exclusive": [
+        "bloated-bilesac",
+        "curse-whistle",
+        "engorgers-orb",
+        "fertile-wraps"
+      ],
+      "main": [
+        "ball-of-light",
+        "chaotic-sacrifice",
+        "claszureme-cloak",
+        "explosive-boots",
+        "frostburn-skull",
+        "keen-beacon",
+        "oyo-malt-draught",
+        "shadow-priests-chasuble",
+        "staff-of-the-scion",
+        "stormcrafters-armor",
+        "veil-of-avernus",
+        "voodoo-staff"
+      ],
+      "flex": [
+        "aggrons-lucky-tibia",
+        "aiushthas-pendant",
+        "calming-mask",
+        "gorgons-gem",
+        "kings-pincer",
+        "lightning-generals-hat",
+        "nishai-totem",
+        "old-pebble",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "rizzraks-saw",
+        "rune-cache",
+        "shopkeepers-favor",
+        "skeletal-grimoire",
+        "strygwyrs-tooth",
+        "ultimyr-hellchains",
+        "unicycle"
+      ]
+    },
+    {
+      "name": "Crystal Maiden",
+      "exclusive": [
+        "arctic-coat",
+        "chilling-cane",
+        "frosty-locket",
+        "miniature-igloo"
+      ],
+      "main": [
+        "ball-of-light",
+        "bright-feather",
+        "calming-mask",
+        "chaotic-sacrifice",
+        "claszureme-cloak",
+        "frogling-bell",
+        "frostburn-skull",
+        "gorgons-gem",
+        "grand-magus-staff",
+        "staff-of-the-scion",
+        "stormcrafters-armor",
+        "voodoo-staff"
+      ],
+      "flex": [
+        "aggrons-lucky-tibia",
+        "aiushthas-pendant",
+        "explosive-boots",
+        "fundamental-threads",
+        "keen-beacon",
+        "lightning-generals-hat",
+        "loomkeepers-chausses",
+        "olympian-gauntlets",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "shopkeepers-favor",
+        "skeletal-grimoire",
+        "slom-whistle",
+        "strygwyrs-tooth",
+        "ultimyr-hellchains",
+        "unicycle"
+      ]
+    },
+    {
+      "name": "Dark Seer",
+      "exclusive": [
+        "damathryx-belt",
+        "ishkafels-kaleidoscope",
+        "pocket-mirror",
+        "quantum-knuckles"
+      ],
+      "main": [
+        "aiushthas-pendant",
+        "axe",
+        "ball-of-light",
+        "chaotic-sacrifice",
+        "explosive-boots",
+        "frostburn-skull",
+        "olympian-gauntlets",
+        "oyo-malt-draught",
+        "staff-of-the-scion",
+        "stormcrafters-armor",
+        "trample-claws",
+        "veil-of-avernus"
+      ],
+      "flex": [
+        "admirals-cutlass",
+        "aggrons-lucky-tibia",
+        "aziyog-scythe",
+        "calming-mask",
+        "claszureme-cloak",
+        "gorgons-gem",
+        "keen-beacon",
+        "lightning-generals-hat",
+        "nishai-totem",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "rune-cache",
+        "shopkeepers-favor",
+        "skeletal-grimoire",
+        "slom-whistle",
+        "strygwyrs-tooth",
+        "unicycle"
+      ]
+    },
+    {
+      "name": "Dawnbreaker",
+      "exclusive": [
+        "gleaming-hammer",
+        "pulsar-explosion",
+        "solar-battery",
+        "sunward-armor"
+      ],
+      "main": [
+        "axe",
+        "aziyog-scythe",
+        "fundamental-threads",
+        "nishai-totem",
+        "old-pebble",
+        "oyo-malt-draught",
+        "rigwarls-backplate",
+        "shadow-priests-chasuble",
+        "slom-whistle",
+        "trample-claws",
+        "veil-of-avernus",
+        "xins-flame"
+      ],
+      "flex": [
+        "admirals-cutlass",
+        "aggrons-lucky-tibia",
+        "azwraiths-spear",
+        "ball-of-light",
+        "circlet-of-the-omniscience",
+        "explosive-boots",
+        "gummy-vitamin",
+        "keen-beacon",
+        "kings-pincer",
+        "nothl-spear",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "rizzraks-saw",
+        "rune-cache",
+        "shopkeepers-favor",
+        "snowball-from-cobalt",
+        "staff-of-the-scion",
+        "strygwyrs-tooth",
+        "unicycle"
+      ]
+    },
+    {
+      "name": "Dazzle",
+      "exclusive": [
+        "dezun-charm",
+        "gravediggers-cloak",
+        "hexbloom-orchid",
+        "nothl-sigil"
+      ],
+      "main": [
+        "aiushthas-pendant",
+        "chaotic-sacrifice",
+        "circlet-of-the-omniscience",
+        "claszureme-cloak",
+        "frogling-bell",
+        "fundamental-threads",
+        "gorgons-gem",
+        "lightning-generals-hat",
+        "paragons-hammer",
+        "stormcrafters-armor",
+        "voodoo-staff",
+        "zarukina-cape"
+      ],
+      "flex": [
+        "aggrons-lucky-tibia",
+        "bright-feather",
+        "calming-mask",
+        "explosive-boots",
+        "gatling-core",
+        "keen-beacon",
+        "loomkeepers-chausses",
+        "old-pebble",
+        "olympian-gauntlets",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "shopkeepers-favor",
+        "side-gunner",
+        "slom-whistle",
+        "slyraks-heart",
+        "staff-of-the-scion",
+        "strygwyrs-tooth",
+        "ultimyr-hellchains",
+        "unicycle"
+      ]
+    },
+    {
+      "name": "Gyrocopter",
+      "exclusive": [
+        "aviators-radio",
+        "napalm-array",
+        "rocket-rig",
+        "wingmans-badge"
+      ],
+      "main": [
+        "chaotic-sacrifice",
+        "explosive-boots",
+        "jaw-of-the-vile",
+        "keen-beacon",
+        "lightning-generals-hat",
+        "nightsilver-glaive",
+        "old-pebble",
+        "olympian-gauntlets",
+        "slyraks-heart",
+        "staff-of-the-scion",
+        "strygwyrs-tooth",
+        "zarukina-cape"
+      ],
+      "flex": [
+        "aggrons-lucky-tibia",
+        "flightless-tachi",
+        "frostburn-skull",
+        "gatling-core",
+        "gorgons-gem",
+        "grand-magus-staff",
+        "gummy-vitamin",
+        "kings-pincer",
+        "loomkeepers-chausses",
+        "nothl-spear",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "shodo-tanto",
+        "shopkeepers-favor",
+        "skeletal-grimoire",
+        "slom-whistle",
+        "unicycle",
+        "veil-of-avernus"
+      ]
+    },
+    {
+      "name": "Hoodwink",
+      "exclusive": [
+        "bandits-net",
+        "conifer-caltrops",
+        "seed-repeater",
+        "squirrel-scope"
+      ],
+      "main": [
+        "ball-of-light",
+        "claszureme-cloak",
+        "explosive-boots",
+        "gorgons-gem",
+        "gummy-vitamin",
+        "keen-beacon",
+        "old-pebble",
+        "side-gunner",
+        "staff-of-the-scion",
+        "trample-claws",
+        "voodoo-staff",
+        "yurneros-katana"
+      ],
+      "flex": [
+        "aggrons-lucky-tibia",
+        "chaotic-sacrifice",
+        "flightless-tachi",
+        "frostburn-skull",
+        "gatling-core",
+        "lightning-generals-hat",
+        "nightsilver-glaive",
+        "olympian-gauntlets",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "shodo-tanto",
+        "shopkeepers-favor",
+        "slom-whistle",
+        "slyraks-heart",
+        "stormcrafters-armor",
+        "strygwyrs-tooth",
+        "unicycle"
+      ]
+    },
+    {
+      "name": "Invoker",
+      "exclusive": [
+        "buluphonts-aureal-halo",
+        "gasters-focusing-lens",
+        "sadrons-fourfold-splinter",
+        "sol-apex-mirror",
+        "taraks-triune-orb"
+      ],
+      "main": [
+        "aggrons-lucky-tibia",
+        "chaotic-sacrifice",
+        "claszureme-cloak",
+        "frostburn-skull",
+        "gorgons-gem",
+        "grand-magus-staff",
+        "lightning-generals-hat",
+        "olympian-gauntlets",
+        "staff-of-the-scion",
+        "stormcrafters-armor",
+        "ultimyr-hellchains"
+      ],
+      "flex": [
+        "aiushthas-pendant",
+        "bright-feather",
+        "calming-mask",
+        "explosive-boots",
+        "loomkeepers-chausses",
+        "nishai-totem",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "rune-cache",
+        "shopkeepers-favor",
+        "side-gunner",
+        "skeletal-grimoire",
+        "slom-whistle",
+        "strygwyrs-tooth",
+        "unicycle",
+        "veil-of-avernus"
+      ]
+    },
+    {
+      "name": "Keeper of the Light",
+      "exclusive": [
+        "celestial-saddle",
+        "prayer-beads",
+        "sanctified-shroud",
+        "wizards-staff"
+      ],
+      "main": [
+        "ball-of-light",
+        "chaotic-sacrifice",
+        "circlet-of-the-omniscience",
+        "claszureme-cloak",
+        "frostburn-skull",
+        "fundamental-threads",
+        "gorgons-gem",
+        "keen-beacon",
+        "shadow-priests-chasuble",
+        "staff-of-the-scion",
+        "stormcrafters-armor",
+        "veil-of-avernus"
+      ],
+      "flex": [
+        "aggrons-lucky-tibia",
+        "bright-feather",
+        "calming-mask",
+        "explosive-boots",
+        "grand-magus-staff",
+        "kings-pincer",
+        "lightning-generals-hat",
+        "loomkeepers-chausses",
+        "olympian-gauntlets",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "rizzraks-saw",
+        "rune-cache",
+        "shopkeepers-favor",
+        "spectral-prowlers",
+        "ultimyr-hellchains",
+        "unicycle",
+        "voodoo-staff"
+      ]
+    },
+    {
+      "name": "Kez",
+      "exclusive": [
+        "adepts-talon",
+        "kraws-old-faithful",
+        "resonant-uchigatana",
+        "shadowhawks-charm"
+      ],
+      "main": [
+        "admirals-cutlass",
+        "claszureme-cloak",
+        "fishing-pole",
+        "gummy-vitamin",
+        "jaw-of-the-vile",
+        "old-pebble",
+        "oyo-malt-draught",
+        "slom-whistle",
+        "strygwyrs-tooth",
+        "xins-flame",
+        "yurneros-katana",
+        "zarukina-cape"
+      ],
+      "flex": [
+        "aggrons-lucky-tibia",
+        "axe",
+        "aziyog-scythe",
+        "azwraiths-spear",
+        "nightsilver-glaive",
+        "nishai-totem",
+        "nothl-spear",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "rizzraks-saw",
+        "shadow-priests-chasuble",
+        "shopkeepers-favor",
+        "side-gunner",
+        "skeletal-grimoire",
+        "slyraks-heart",
+        "snowball-from-cobalt",
+        "spectral-prowlers",
+        "trample-claws",
+        "unicycle"
+      ]
+    },
+    {
+      "name": "Kunkka",
+      "exclusive": [
+        "captains-wheel",
+        "claddish-cutlass",
+        "sea-legs",
+        "tiny-boat"
+      ],
+      "main": [
+        "axe",
+        "claszureme-cloak",
+        "explosive-boots",
+        "fishing-pole",
+        "old-pebble",
+        "oyo-malt-draught",
+        "rigwarls-backplate",
+        "slom-whistle",
+        "slyraks-heart",
+        "strygwyrs-tooth",
+        "trample-claws",
+        "veil-of-avernus"
+      ],
+      "flex": [
+        "aggrons-lucky-tibia",
+        "ball-of-light",
+        "calming-mask",
+        "chaotic-sacrifice",
+        "grand-magus-staff",
+        "jaw-of-the-vile",
+        "kings-pincer",
+        "nishai-totem",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "shodo-tanto",
+        "shopkeepers-favor",
+        "skeletal-grimoire",
+        "snowball-from-cobalt",
+        "staff-of-the-scion",
+        "unicycle",
+        "yurneros-katana"
+      ]
+    },
+    {
+      "name": "Largo",
+      "exclusive": [
+        "bottomless-gullet",
+        "frogling-flippers",
+        "stomping-metronome",
+        "swan-song-score"
+      ],
+      "main": [
+        "axe",
+        "ball-of-light",
+        "circlet-of-the-omniscience",
+        "claszureme-cloak",
+        "explosive-boots",
+        "fundamental-threads",
+        "gorgons-gem",
+        "oyo-malt-draught",
+        "shadow-priests-chasuble",
+        "slom-whistle",
+        "staff-of-the-scion",
+        "veil-of-avernus"
+      ],
+      "flex": [
+        "aggrons-lucky-tibia",
+        "bright-feather",
+        "chaotic-sacrifice",
+        "frostburn-skull",
+        "grand-magus-staff",
+        "nishai-totem",
+        "old-pebble",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "rigwarls-backplate",
+        "shopkeepers-favor",
+        "side-gunner",
+        "skeletal-grimoire",
+        "stormcrafters-armor",
+        "strygwyrs-tooth",
+        "trample-claws",
+        "unicycle"
+      ]
+    },
+    {
+      "name": "Legion Commander",
+      "exclusive": [
+        "bronze-legion-emblem",
+        "commanders-warhorn",
+        "pyrebrand",
+        "stonehall-gauntlet"
+      ],
+      "main": [
+        "axe",
+        "aziyog-scythe",
+        "circlet-of-the-omniscience",
+        "fundamental-threads",
+        "jaw-of-the-vile",
+        "old-pebble",
+        "oyo-malt-draught",
+        "rigwarls-backplate",
+        "shadow-priests-chasuble",
+        "slom-whistle",
+        "trample-claws",
+        "veil-of-avernus"
+      ],
+      "flex": [
+        "admirals-cutlass",
+        "aggrons-lucky-tibia",
+        "aiushthas-pendant",
+        "claszureme-cloak",
+        "fishing-pole",
+        "flightless-tachi",
+        "gummy-vitamin",
+        "nothl-spear",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "shopkeepers-favor",
+        "snowball-from-cobalt",
+        "spectral-prowlers",
+        "strygwyrs-tooth",
+        "unicycle",
+        "yurneros-katana",
+        "zarukina-cape"
+      ]
+    },
+    {
+      "name": "Lina",
+      "exclusive": [
+        "brightest-core",
+        "dragon-wings",
+        "smoldering-soul",
+        "splintered-bolt"
+      ],
+      "main": [
+        "chaotic-sacrifice",
+        "claszureme-cloak",
+        "frostburn-skull",
+        "gorgons-gem",
+        "gummy-vitamin",
+        "keen-beacon",
+        "lightning-generals-hat",
+        "olympian-gauntlets",
+        "side-gunner",
+        "slyraks-heart",
+        "staff-of-the-scion",
+        "stormcrafters-armor"
+      ],
+      "flex": [
+        "aggrons-lucky-tibia",
+        "ball-of-light",
+        "flightless-tachi",
+        "gatling-core",
+        "grand-magus-staff",
+        "nightsilver-glaive",
+        "nothl-spear",
+        "old-pebble",
+        "paragons-hammer",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "shodo-tanto",
+        "shopkeepers-favor",
+        "strygwyrs-tooth",
+        "unicycle",
+        "voodoo-staff",
+        "zarukina-cape"
+      ]
+    },
+    {
+      "name": "Marci",
+      "exclusive": [
+        "porters-gauntlets",
+        "royal-escort-sash",
+        "springstep-boots",
+        "tempest-wraps"
+      ],
+      "main": [
+        "axe",
+        "aziyog-scythe",
+        "flightless-tachi",
+        "fundamental-threads",
+        "gummy-vitamin",
+        "jaw-of-the-vile",
+        "nothl-spear",
+        "old-pebble",
+        "oyo-malt-draught",
+        "slom-whistle",
+        "veil-of-avernus",
+        "zarukina-cape"
+      ],
+      "flex": [
+        "admirals-cutlass",
+        "aggrons-lucky-tibia",
+        "ball-of-light",
+        "calming-mask",
+        "chaotic-sacrifice",
+        "claszureme-cloak",
+        "fishing-pole",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "rizzraks-saw",
+        "shadow-priests-chasuble",
+        "shopkeepers-favor",
+        "slyraks-heart",
+        "snowball-from-cobalt",
+        "spectral-prowlers",
+        "staff-of-the-scion",
+        "strygwyrs-tooth",
+        "trample-claws",
+        "unicycle"
+      ]
+    },
+    {
+      "name": "Mars",
+      "exclusive": [
+        "boomstick",
+        "colosseum",
+        "legion-standard",
+        "total-rebuke"
+      ],
+      "main": [
+        "aziyog-scythe",
+        "calming-mask",
+        "fishing-pole",
+        "fundamental-threads",
+        "nothl-spear",
+        "old-pebble",
+        "oyo-malt-draught",
+        "rigwarls-backplate",
+        "shadow-priests-chasuble",
+        "slom-whistle",
+        "trample-claws",
+        "veil-of-avernus"
+      ],
+      "flex": [
+        "admirals-cutlass",
+        "aggrons-lucky-tibia",
+        "azwraiths-spear",
+        "ball-of-light",
+        "circlet-of-the-omniscience",
+        "explosive-boots",
+        "gummy-vitamin",
+        "jaw-of-the-vile",
+        "keen-beacon",
+        "kings-pincer",
+        "nishai-totem",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "rizzraks-saw",
+        "shopkeepers-favor",
+        "snowball-from-cobalt",
+        "strygwyrs-tooth",
+        "unicycle"
+      ]
+    },
+    {
+      "name": "Mirana",
+      "exclusive": [
+        "moonlit-fletching",
+        "moonstrider-saddle",
+        "starcallers-sight",
+        "sunburst-quiver"
+      ],
+      "main": [
+        "claszureme-cloak",
+        "frostburn-skull",
+        "gatling-core",
+        "kings-pincer",
+        "nightsilver-glaive",
+        "old-pebble",
+        "olympian-gauntlets",
+        "paragons-hammer",
+        "side-gunner",
+        "slyraks-heart",
+        "xins-flame",
+        "zarukina-cape"
+      ],
+      "flex": [
+        "aggrons-lucky-tibia",
+        "aiushthas-pendant",
+        "calming-mask",
+        "explosive-boots",
+        "flightless-tachi",
+        "gummy-vitamin",
+        "jaw-of-the-vile",
+        "keen-beacon",
+        "lightning-generals-hat",
+        "nothl-spear",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "shopkeepers-favor",
+        "slom-whistle",
+        "staff-of-the-scion",
+        "strygwyrs-tooth",
+        "unicycle"
+      ]
+    },
+    {
+      "name": "Muerta",
+      "exclusive": [
+        "deadeye-flintlocks",
+        "restless-round",
+        "revenant-charm",
+        "veilwalkers-shroud"
+      ],
+      "main": [
+        "chaotic-sacrifice",
+        "claszureme-cloak",
+        "frostburn-skull",
+        "gatling-core",
+        "gorgons-gem",
+        "gummy-vitamin",
+        "lightning-generals-hat",
+        "nightsilver-glaive",
+        "olympian-gauntlets",
+        "side-gunner",
+        "slyraks-heart",
+        "staff-of-the-scion"
+      ],
+      "flex": [
+        "aggrons-lucky-tibia",
+        "aiushthas-pendant",
+        "grand-magus-staff",
+        "jaw-of-the-vile",
+        "kings-pincer",
+        "old-pebble",
+        "paragons-hammer",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "shodo-tanto",
+        "shopkeepers-favor",
+        "slom-whistle",
+        "stormcrafters-armor",
+        "strygwyrs-tooth",
+        "unicycle",
+        "voodoo-staff"
+      ]
+    },
+    {
+      "name": "Oracle",
+      "exclusive": [
+        "false-prophets-manuscripts",
+        "fatespinners-threads",
+        "flameweavers-spark",
+        "wheel-of-fortune"
+      ],
+      "main": [
+        "chaotic-sacrifice",
+        "circlet-of-the-omniscience",
+        "claszureme-cloak",
+        "frogling-bell",
+        "frostburn-skull",
+        "fundamental-threads",
+        "gorgons-gem",
+        "grand-magus-staff",
+        "shadow-priests-chasuble",
+        "staff-of-the-scion",
+        "stormcrafters-armor",
+        "veil-of-avernus"
+      ],
+      "flex": [
+        "aggrons-lucky-tibia",
+        "ball-of-light",
+        "bright-feather",
+        "keen-beacon",
+        "kings-pincer",
+        "lightning-generals-hat",
+        "loomkeepers-chausses",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "rizzraks-saw",
+        "rune-cache",
+        "shopkeepers-favor",
+        "strygwyrs-tooth",
+        "ultimyr-hellchains",
+        "unicycle",
+        "voodoo-staff"
+      ]
+    },
+    {
+      "name": "Snapfire",
+      "exclusive": [
+        "autocannon",
+        "dragon-shells",
+        "spread-shooter",
+        "sugarsnaps"
+      ],
+      "main": [
+        "ball-of-light",
+        "claszureme-cloak",
+        "frostburn-skull",
+        "grand-magus-staff",
+        "gummy-vitamin",
+        "nightsilver-glaive",
+        "oyo-malt-draught",
+        "rizzraks-saw",
+        "side-gunner",
+        "slom-whistle",
+        "slyraks-heart",
+        "trample-claws"
+      ],
+      "flex": [
+        "aggrons-lucky-tibia",
+        "chaotic-sacrifice",
+        "explosive-boots",
+        "gorgons-gem",
+        "keen-beacon",
+        "nothl-spear",
+        "olympian-gauntlets",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "shodo-tanto",
+        "shopkeepers-favor",
+        "skeletal-grimoire",
+        "staff-of-the-scion",
+        "strygwyrs-tooth",
+        "unicycle",
+        "veil-of-avernus"
+      ]
+    },
+    {
+      "name": "Sniper",
+      "exclusive": [
+        "drum-magazine",
+        "flak-bombs",
+        "sawed-off-barrel",
+        "training-scope"
+      ],
+      "main": [
+        "calming-mask",
+        "chaotic-sacrifice",
+        "claszureme-cloak",
+        "flightless-tachi",
+        "gatling-core",
+        "gummy-vitamin",
+        "jaw-of-the-vile",
+        "nightsilver-glaive",
+        "side-gunner",
+        "slyraks-heart",
+        "voodoo-staff",
+        "zarukina-cape"
+      ],
+      "flex": [
+        "aggrons-lucky-tibia",
+        "ball-of-light",
+        "frostburn-skull",
+        "gorgons-gem",
+        "lightning-generals-hat",
+        "old-pebble",
+        "olympian-gauntlets",
+        "paragons-hammer",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "shodo-tanto",
+        "shopkeepers-favor",
+        "skeletal-grimoire",
+        "slom-whistle",
+        "strygwyrs-tooth",
+        "unicycle"
+      ]
+    },
+    {
+      "name": "Spirit Breaker",
+      "exclusive": [
+        "frenzied-whistle",
+        "heavy-dice",
+        "imperators-regalia",
+        "planeshifting-gauntlets"
+      ],
+      "main": [
+        "axe",
+        "claszureme-cloak",
+        "explosive-boots",
+        "jaw-of-the-vile",
+        "kings-pincer",
+        "old-pebble",
+        "oyo-malt-draught",
+        "rigwarls-backplate",
+        "slom-whistle",
+        "trample-claws",
+        "veil-of-avernus",
+        "zarukina-cape"
+      ],
+      "flex": [
+        "admirals-cutlass",
+        "aggrons-lucky-tibia",
+        "ball-of-light",
+        "bright-feather",
+        "fishing-pole",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "rune-cache",
+        "shodo-tanto",
+        "shopkeepers-favor",
+        "snowball-from-cobalt",
+        "spectral-prowlers",
+        "strygwyrs-tooth",
+        "unicycle",
+        "voodoo-staff"
+      ]
+    },
+    {
+      "name": "Techies",
+      "exclusive": [
+        "bombastic-ordnance",
+        "cluster-charge",
+        "medic-spring",
+        "spare-coil"
+      ],
+      "main": [
+        "claszureme-cloak",
+        "frogling-bell",
+        "frostburn-skull",
+        "gorgons-gem",
+        "keen-beacon",
+        "phoenix-ash",
+        "slom-whistle",
+        "staff-of-the-scion",
+        "trample-claws",
+        "veil-of-avernus",
+        "voodoo-staff",
+        "xins-flame"
+      ],
+      "flex": [
+        "aggrons-lucky-tibia",
+        "aiushthas-pendant",
+        "axe",
+        "ball-of-light",
+        "calming-mask",
+        "fundamental-threads",
+        "grand-magus-staff",
+        "kings-pincer",
+        "nishai-totem",
+        "old-pebble",
+        "razzils-midas-tonic",
+        "shopkeepers-favor",
+        "stormcrafters-armor",
+        "strygwyrs-tooth",
+        "unicycle"
+      ]
+    },
+    {
+      "name": "Timbersaw",
+      "exclusive": [
+        "barbed-plate",
+        "lifeline-chain",
+        "warped-saw",
+        "whirlwind-rig"
+      ],
+      "main": [
+        "axe",
+        "ball-of-light",
+        "claszureme-cloak",
+        "explosive-boots",
+        "keen-beacon",
+        "nishai-totem",
+        "old-pebble",
+        "oyo-malt-draught",
+        "slom-whistle",
+        "trample-claws",
+        "veil-of-avernus",
+        "voodoo-staff"
+      ],
+      "flex": [
+        "aggrons-lucky-tibia",
+        "calming-mask",
+        "fishing-pole",
+        "frostburn-skull",
+        "gorgons-gem",
+        "grand-magus-staff",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "rigwarls-backplate",
+        "shadow-priests-chasuble",
+        "shopkeepers-favor",
+        "skeletal-grimoire",
+        "staff-of-the-scion",
+        "stormcrafters-armor",
+        "strygwyrs-tooth",
+        "unicycle",
+        "xins-flame"
+      ]
+    },
+    {
+      "name": "Troll Warlord",
+      "exclusive": [
+        "berserkers-kit",
+        "hypnotic-salts",
+        "rage-band",
+        "trick-hatchets"
+      ],
+      "main": [
+        "aziyog-scythe",
+        "claszureme-cloak",
+        "flightless-tachi",
+        "jaw-of-the-vile",
+        "nothl-spear",
+        "old-pebble",
+        "oyo-malt-draught",
+        "paragons-hammer",
+        "slom-whistle",
+        "slyraks-heart",
+        "snowball-from-cobalt",
+        "yurneros-katana"
+      ],
+      "flex": [
+        "admirals-cutlass",
+        "aggrons-lucky-tibia",
+        "axe",
+        "fishing-pole",
+        "gatling-core",
+        "nightsilver-glaive",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "rigwarls-backplate",
+        "shadow-priests-chasuble",
+        "shodo-tanto",
+        "shopkeepers-favor",
+        "side-gunner",
+        "skeletal-grimoire",
+        "spectral-prowlers",
+        "strygwyrs-tooth",
+        "ultimyr-hellchains",
+        "unicycle",
+        "veil-of-avernus"
+      ]
+    },
+    {
+      "name": "Ursa",
+      "exclusive": [
+        "bear-scouts-sash",
+        "dirty-claws",
+        "rampage-paws",
+        "sharp-shredders"
+      ],
+      "main": [
+        "axe",
+        "aziyog-scythe",
+        "azwraiths-spear",
+        "fishing-pole",
+        "flightless-tachi",
+        "jaw-of-the-vile",
+        "old-pebble",
+        "oyo-malt-draught",
+        "slyraks-heart",
+        "veil-of-avernus",
+        "yurneros-katana",
+        "zarukina-cape"
+      ],
+      "flex": [
+        "admirals-cutlass",
+        "aggrons-lucky-tibia",
+        "ball-of-light",
+        "claszureme-cloak",
+        "explosive-boots",
+        "gummy-vitamin",
+        "keen-beacon",
+        "nightsilver-glaive",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "rigwarls-backplate",
+        "shadow-priests-chasuble",
+        "shopkeepers-favor",
+        "side-gunner",
+        "snowball-from-cobalt",
+        "spectral-prowlers",
+        "strygwyrs-tooth",
+        "unicycle"
+      ]
+    },
+    {
+      "name": "Venomancer",
+      "exclusive": [
+        "miasma-fang",
+        "nesting-urn",
+        "serpent-locket",
+        "spiteblood-gland"
+      ],
+      "main": [
+        "chaotic-sacrifice",
+        "circlet-of-the-omniscience",
+        "claszureme-cloak",
+        "frogling-bell",
+        "frostburn-skull",
+        "fundamental-threads",
+        "gorgons-gem",
+        "gummy-vitamin",
+        "keen-beacon",
+        "side-gunner",
+        "staff-of-the-scion",
+        "ultimyr-hellchains"
+      ],
+      "flex": [
+        "aggrons-lucky-tibia",
+        "ball-of-light",
+        "calming-mask",
+        "kings-pincer",
+        "lightning-generals-hat",
+        "nightsilver-glaive",
+        "old-pebble",
+        "olympian-gauntlets",
+        "oyo-malt-draught",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "shopkeepers-favor",
+        "skeletal-grimoire",
+        "slom-whistle",
+        "stormcrafters-armor",
+        "strygwyrs-tooth",
+        "unicycle"
+      ]
+    },
+    {
+      "name": "Void Spirit",
+      "exclusive": [
+        "aether-echoes",
+        "dimensional-blade",
+        "reverberating-gloves",
+        "rift-aid-kit"
+      ],
+      "main": [
+        "claszureme-cloak",
+        "frostburn-skull",
+        "kings-pincer",
+        "lightning-generals-hat",
+        "nishai-totem",
+        "old-pebble",
+        "oyo-malt-draught",
+        "slyraks-heart",
+        "staff-of-the-scion",
+        "trample-claws",
+        "veil-of-avernus",
+        "xins-flame"
+      ],
+      "flex": [
+        "admirals-cutlass",
+        "aggrons-lucky-tibia",
+        "axe",
+        "aziyog-scythe",
+        "ball-of-light",
+        "fishing-pole",
+        "gummy-vitamin",
+        "jaw-of-the-vile",
+        "nightsilver-glaive",
+        "olympian-gauntlets",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "rizzraks-saw",
+        "shopkeepers-favor",
+        "stormcrafters-armor",
+        "strygwyrs-tooth",
+        "unicycle",
+        "voodoo-staff"
+      ]
+    },
+    {
+      "name": "Windranger",
+      "exclusive": [
+        "behemoths-sinew",
+        "bladed-fletchettes",
+        "scattering-prism",
+        "sunbreeze-twine"
+      ],
+      "main": [
+        "chaotic-sacrifice",
+        "explosive-boots",
+        "flightless-tachi",
+        "kings-pincer",
+        "lightning-generals-hat",
+        "nightsilver-glaive",
+        "olympian-gauntlets",
+        "shodo-tanto",
+        "side-gunner",
+        "slyraks-heart",
+        "strygwyrs-tooth",
+        "ultimyr-hellchains"
+      ],
+      "flex": [
+        "aggrons-lucky-tibia",
+        "aiushthas-pendant",
+        "ball-of-light",
+        "grand-magus-staff",
+        "gummy-vitamin",
+        "keen-beacon",
+        "old-pebble",
+        "phoenix-ash",
+        "razzils-midas-tonic",
+        "shopkeepers-favor",
+        "slom-whistle",
+        "spectral-prowlers",
+        "stormcrafters-armor",
+        "unicycle",
+        "veil-of-avernus",
+        "voodoo-staff"
+      ]
+    }
+  ]
+}
+
