@@ -6,7 +6,7 @@ A browser-local companion for the Dota 2 Midway of Madness achievements. Track 1
 
 Use Node.js 24 with Corepack enabled. Run `pnpm install --frozen-lockfile` and `pnpm dev`. Run `pnpm build`, `pnpm check` and `pnpm test` for checks. Use `pnpm preview` to preview the production build locally.
 
-The Pages workflow runs on pushes to main and manual dispatch. It prerenders the app with `VITE_BASE_PATH=/d2-mom-tracker/` and deploys `dist/client`. The repository's Pages source must be GitHub Actions.
+The [Deploy Pages workflow](https://github.com/akshatmittal/d2-mom-tracker/actions/workflows/deploy-pages.yml) runs on pushes to `main` and can also be started manually. It prerenders the app with `VITE_BASE_PATH=/d2-mom-tracker/` and deploys `dist/client`. The repository's Pages source must be GitHub Actions.
 
 ## Tracking
 
