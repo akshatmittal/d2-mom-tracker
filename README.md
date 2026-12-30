@@ -21,6 +21,6 @@ Balanced adds 0.25 to the score of uncleared heroes. Hero clears puts all unclea
 
 ## Sources
 
-The souvenir recognition modules (except portraits.ts), catalogue, order tables and sprite sheets come from [Elandig's tracker](https://github.com/Elandig/d2-mom-souvenir-tracker). See [MIT notice](THIRD-PARTY-LICENSE.txt) for code attribution. Keep the catalogue and both sprite sheets in sync, as artwork is indexed by position. The two inactive entries Monkey's Paw and Riftshadow Crystal are excluded. [MidwayWiki](https://midwaywiki.com/) provides additional reference information. No live wiki requests are required.
+Keep the catalogue and both sprite sheets in sync, as artwork is indexed by position. The two inactive entries Monkey's Paw and Riftshadow Crystal are excluded. [MidwayWiki](https://midwaywiki.com/) provides additional reference information. No live wiki requests are required.
 
 Unofficial fan project. Dota 2, its artwork and trademarks belong to Valve Corporation.
