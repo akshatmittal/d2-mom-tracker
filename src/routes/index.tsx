@@ -156,16 +156,18 @@ function Importer({
 }: {
   kind: Kind;
   setKind: (k: Kind) => void;
-  save: (v: string[]) => void;
+  save: (v: string[], replace: boolean) => void;
   close: () => void;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
   const job = useRef<AbortController | null>(null);
   const [result, set] = useState<Awaited<ReturnType<typeof scan>>>();
   const [status, message] = useState("");
+  const [replace, setReplace] = useState(false);
   const [preview, show] = useState("");
   function clear() {
     job.current?.abort();
+    setReplace(false);
     set(undefined);
     message("");
     show("");
@@ -229,7 +231,7 @@ function Importer({
         </div>
         <p>
           {kind === "heroes"
-            ? "Beta · Crop closely around the D5+ achievement portraits. Include the full grid, with cleared heroes in color."
+            ? "Capture the D5+ achievement tooltip with all 31 square hero icons, including the last icon on the third row."
             : "Hover over the souvenir achievement in Dota 2. Capture the whole grid, including all 12 columns and the last row."}
         </p>
         <label
@@ -275,13 +277,20 @@ function Importer({
       </div>
       {result && (
         <footer>
-          <small>Existing progress is kept.</small>
+          <label className="replace">
+            <input
+              type="checkbox"
+              checked={replace}
+              onChange={(e) => setReplace(e.target.checked)}
+            />{" "}
+            Replace saved {names[kind].toLowerCase()}
+          </label>
           <button
             className="primary"
-            disabled={!result.selected.length}
-            onClick={() => save(result.selected)}
+            disabled={!replace && !result.selected.length}
+            onClick={() => save(result.selected, replace)}
           >
-            Add selected
+            {replace ? "Replace" : "Add selected"}
           </button>
         </footer>
       )}
@@ -577,11 +586,13 @@ function Dashboard() {
           kind={upload}
           setKind={open}
           close={() => open(undefined)}
-          save={(values) => {
+          save={(values, replace) => {
             undo(p);
             save({
               ...p,
-              [upload]: Array.from(new Set([...p[upload], ...values])),
+              [upload]: replace
+                ? values
+                : Array.from(new Set([...p[upload], ...values])),
             });
             open(undefined);
           }}

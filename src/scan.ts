@@ -9,11 +9,13 @@ export async function scan(file: File, kind: Kind, signal: AbortSignal) {
   try {
     const [source, sheet] = await Promise.all([
       decode(url),
-      decode("/" + kind + ".png"),
+      kind === "heroes"
+        ? null
+        : decode(import.meta.env.BASE_URL + "souvenirs.png"),
     ]);
     if (signal.aborted) throw Error("Cancelled");
     const full = pixels(source, 4100, 2200),
-      atlas = pixels(sheet, 512, 384);
+      atlas = sheet && pixels(sheet, 512, 384);
     const worker =
       kind === "heroes" ? new PortraitWorker() : new SouvenirWorker();
     try {
@@ -33,7 +35,11 @@ export async function scan(file: File, kind: Kind, signal: AbortSignal) {
               ),
             );
           if (kind === "heroes") {
-            const hits = data as { id: number; color: number; score: number }[];
+            const hits = data as {
+              id: number;
+              cleared: boolean;
+              uncertain: boolean;
+            }[];
             if (!hits.length)
               return reject(
                 Error(
@@ -42,25 +48,51 @@ export async function scan(file: File, kind: Kind, signal: AbortSignal) {
               );
             resolve({
               selected: hits
-                .filter((x) => x.color > 14)
+                .filter((x) => x.cleared)
                 .map((x) => heroes[x.id].name),
-              review: hits
-                .filter((x) => x.score < 0.86)
-                .map((x) => heroes[x.id].name),
+              review: heroes
+                .filter((_, i) => !hits.some((x) => x.id === i && !x.uncertain))
+                .map((h) => h.name),
               note:
                 hits.length +
-                " portraits detected. Color indicates a clear. Verify every selection.",
+                " of 31 icons detected. Check the selections against your D5+ count.",
             });
           } else {
             const { matches, boundary, counter } = data.result as Scan;
             const uncertain = matches.filter((m) => m.reason);
+            const missingOnly = matches.every(
+              (m, i) =>
+                !m.reason ||
+                (i >= boundary &&
+                  m.reason === "Check artwork" &&
+                  matches.findIndex((other) => other.index === m.alternative) >=
+                    boundary),
+            );
+            const notAssigned = items.filter(
+              (item) => !matches.some((m) => m.index === item.index),
+            );
+            const unknown = matches.flatMap((m, i) => (m.index < 0 ? [i] : []));
+            const inferred =
+              matches.length === items.length &&
+              unknown.length > 0 &&
+              unknown.length <= 8 &&
+              unknown.every((i) => i < boundary);
+            const known = matches
+              .slice(0, boundary)
+              .flatMap((m) => (items[m.index] ? [items[m.index].id] : []));
+
             resolve({
-              selected: matches
-                .slice(0, boundary)
-                .flatMap((m) => (items[m.index] ? [items[m.index].id] : [])),
-              review: uncertain.flatMap((m) =>
-                [items[m.index]?.id, items[m.alternative]?.id].filter(Boolean),
-              ),
+              selected: inferred
+                ? [...known, ...notAssigned.map((i) => i.id)]
+                : known,
+              review: [
+                ...notAssigned.map((i) => i.id),
+                ...uncertain.flatMap((m) =>
+                  [items[m.index]?.id, items[m.alternative]?.id].filter(
+                    Boolean,
+                  ),
+                ),
+              ],
               note:
                 matches.length +
                 " slots found · " +
@@ -69,7 +101,11 @@ export async function scan(file: File, kind: Kind, signal: AbortSignal) {
                 (counter && counter.collected !== boundary
                   ? "Counter differs from colors. "
                   : "") +
-                "Check highlighted items.",
+                (uncertain.length
+                  ? missingOnly
+                    ? "Only gray icons need review."
+                    : "Check highlighted items."
+                  : ""),
             });
           }
         };
@@ -77,7 +113,7 @@ export async function scan(file: File, kind: Kind, signal: AbortSignal) {
           full,
           atlas,
           count: heroes.length,
-          small: pixels(source, 1750, 900),
+          small: sheet && pixels(source, 1750, 900),
           photo: false,
           local: [],
         });

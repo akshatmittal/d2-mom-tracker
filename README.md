@@ -4,13 +4,15 @@ A browser-local companion for the Dota 2 Midway of Madness achievements. Track 1
 
 ## Development
 
-Use Node.js 24 and npm. Run `npm ci` and `npm run dev`. Run `npm test`, `npm run check` and `npm run build` for checks. Use `npm run preview` to preview the production build locally.
+Use Node.js 24 with Corepack enabled. Run `pnpm install --frozen-lockfile` and `pnpm dev`. Run `pnpm build`, `pnpm check` and `pnpm test` for checks. Use `pnpm preview` to preview the production build locally.
+
+The Pages workflow runs on pushes to main and manual dispatch. It prerenders the app with `VITE_BASE_PATH=/d2-mom-tracker/` and deploys `dist/client`. The repository's Pages source must be GitHub Actions.
 
 ## Tracking
 
 - Import a PNG, JPEG or WebP by pasting, dropping or choosing a screenshot. Capture the full 12-column souvenir achievement grid.
-- For D5+ clears, crop to just the achievement portrait grid. The experimental scanner expects landscape portraits, with completed heroes in color and others grayscale. Different artwork, overlays or aspect ratios can cause missed or incorrect matches.
-- Review the selected entries before adding. Imports merge with saved progress. Undo the latest import before making further edits, or toggle individual entries anytime.
+- For D5+ clears, crop to just the achievement portrait grid. Include all 31 square minimap icons in the 15-column grid. The scanner matches normalized luminance features and uses the transition from colored to grayscale icons to determine completion. Different artwork, overlays or aspect ratios can cause missed or incorrect matches.
+- Review the selected entries before adding. Imports merge with saved progress by default. Enable Replace to correct previous false positives for just the selected achievement. Undo the latest import before making further edits, or toggle individual entries anytime.
 - Images are processed in browser workers and discarded. Progress stays in localStorage on this browser and origin. Clearing site data removes it.
 
 ## Rankings

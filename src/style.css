@@ -705,3 +705,14 @@ dialog footer {
     gap: 10px;
   }
 }
+.replace {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.replace input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--purple);
+}
